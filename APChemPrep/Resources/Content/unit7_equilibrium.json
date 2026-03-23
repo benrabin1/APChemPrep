@@ -1,0 +1,100 @@
+{
+  "unitNumber": 7,
+  "title": "Equilibrium",
+  "description": "Equilibrium constants, ICE tables, Le Chatelier's principle, and Ksp.",
+  "colorHex": "#7B2D8B",
+  "sections": [
+    {
+      "title": "Equilibrium and Keq",
+      "body": "At equilibrium, the rates of the forward and reverse reactions are equal. Concentrations no longer change (but the reaction is still occurring).\n\nFor aA + bB ⇌ cC + dD:\nKc = [C]^c[D]^d / [A]^a[B]^b\n\nRules for writing K:\n• Pure solids and pure liquids (including the solvent, water) are OMITTED from K expressions.\n• Kp uses partial pressures; relates to Kc by: Kp = Kc(RT)^Δn where Δn = moles gas products − moles gas reactants.\n\nK > 1: products favored at equilibrium\nK < 1: reactants favored at equilibrium\nK = 1: roughly equal concentrations",
+      "keyTerms": ["equilibrium", "equilibrium constant", "Kc", "Kp", "reaction quotient Q", "ICE table"]
+    },
+    {
+      "title": "ICE Tables",
+      "body": "ICE = Initial, Change, Equilibrium. Used to find equilibrium concentrations.\n\nSteps:\n1. Write initial concentrations (I)\n2. Set up changes using the stoichiometric ratio (C): reactants lose −x, products gain +x (or multiples)\n3. Add I + C to get equilibrium expressions (E)\n4. Substitute into K expression and solve for x\n\nSmall x approximation: if K is very small (< 10⁻⁴) and initial concentration is large, [A]eq ≈ [A]initial\n\nQ vs. K:\n• Q < K: reaction proceeds forward\n• Q > K: reaction proceeds reverse\n• Q = K: at equilibrium",
+      "keyTerms": ["ICE table", "reaction quotient Q", "small x approximation", "equilibrium concentration"]
+    },
+    {
+      "title": "Le Chatelier's Principle",
+      "body": "If a system at equilibrium is disturbed, it will shift to counteract the disturbance and re-establish equilibrium.\n\nStresses and responses:\n• Add reactant: shifts forward (toward products)\n• Remove reactant: shifts reverse\n• Add product: shifts reverse\n• Remove product: shifts forward\n• Increase pressure (decrease volume): shifts toward side with fewer moles of gas\n• Decrease pressure (increase volume): shifts toward side with more moles of gas\n• Increase temperature: shifts endothermic direction (treats heat as a reactant for endothermic)\n• Decrease temperature: shifts exothermic direction\n• Adding catalyst: no shift — reaches equilibrium faster, same K\n• Adding inert gas at constant volume: no effect on equilibrium",
+      "keyTerms": ["Le Chatelier's principle", "stress", "equilibrium shift", "pressure effect", "temperature effect", "catalyst effect"]
+    },
+    {
+      "title": "Solubility Equilibria (Ksp)",
+      "body": "Ksp = solubility product constant: the equilibrium constant for dissolving a slightly soluble ionic compound.\n\nFor AB(s) ⇌ A⁺(aq) + B⁻(aq):\nKsp = [A⁺][B⁻]\n\nFor AB₂(s) ⇌ A²⁺(aq) + 2B⁻(aq):\nKsp = [A²⁺][B⁻]² = (s)(2s)² = 4s³\n\nCommon ion effect: adding a common ion (e.g., adding NaCl to AgCl solution) decreases solubility.\n\nComplex ion formation can dramatically increase solubility.\n\nPrecipitation: a precipitate forms when Q > Ksp.",
+      "keyTerms": ["Ksp", "solubility product", "molar solubility", "common ion effect", "precipitation", "complex ion"]
+    }
+  ],
+  "flashcards": [
+    {"front": "What is omitted from equilibrium constant expressions?", "back": "Pure solids and pure liquids (including liquid water as a solvent) are omitted from K expressions."},
+    {"front": "Kp vs. Kc relationship", "back": "Kp = Kc(RT)^Δn, where Δn = moles of gaseous products − moles of gaseous reactants, R = 0.0821, T in Kelvin."},
+    {"front": "Q > K: what happens?", "back": "The reaction quotient exceeds K — the reaction shifts in the reverse direction (toward reactants) to reach equilibrium."},
+    {"front": "Le Chatelier — increasing pressure on a gas-phase equilibrium", "back": "The equilibrium shifts toward the side with fewer moles of gas to reduce pressure."},
+    {"front": "Le Chatelier — adding a catalyst", "back": "The reaction reaches equilibrium faster, but the position of equilibrium and value of K do not change."},
+    {"front": "Le Chatelier — increasing temperature for an exothermic reaction", "back": "Temperature increase shifts the equilibrium toward the endothermic (reverse) direction, decreasing K."},
+    {"front": "What does K > 1 tell you?", "back": "Products are favored at equilibrium (more product than reactant at equilibrium)."},
+    {"front": "Ksp expression for Ca₃(PO₄)₂", "back": "Ksp = [Ca²⁺]³[PO₄³⁻]²"},
+    {"front": "Common ion effect on solubility", "back": "Adding a common ion decreases solubility (shifts equilibrium toward the undissolved solid, per Le Chatelier)."},
+    {"front": "ICE table steps", "back": "I: initial concentrations\nC: change (use stoichiometry; reactants −x, products +x)\nE: equilibrium = I + C\nThen substitute E into K expression."},
+    {"front": "How does temperature affect K?", "back": "K changes with temperature. For endothermic reactions, K increases with T. For exothermic reactions, K decreases with T."},
+    {"front": "When does a precipitate form?", "back": "When Q > Ksp, the solution is supersaturated and a precipitate forms until Q = Ksp."},
+    {"front": "Molar solubility (s) of AgCl if Ksp = 1.8×10⁻¹⁰", "back": "AgCl ⇌ Ag⁺ + Cl⁻; Ksp = s² = 1.8×10⁻¹⁰; s = √(1.8×10⁻¹⁰) = 1.34×10⁻⁵ mol/L"}
+  ],
+  "questions": [
+    {
+      "questionText": "For the equilibrium N₂(g) + 3H₂(g) ⇌ 2NH₃(g), what is the expression for Kc?",
+      "choices": [
+        "Kc = [NH₃]² / ([N₂][H₂]³)",
+        "Kc = [N₂][H₂]³ / [NH₃]²",
+        "Kc = [NH₃] / ([N₂][H₂])",
+        "Kc = [NH₃]² / ([N₂][H₂])"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kc = products over reactants, raised to stoichiometric coefficients: [NH₃]² / ([N₂][H₂]³).",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "In the reaction CO(g) + 3H₂(g) ⇌ CH₄(g) + H₂O(g), if more CO is added at equilibrium, the system will:",
+      "choices": [
+        "Shift right (toward products) to consume the added CO",
+        "Shift left (toward reactants)",
+        "Remain at equilibrium because K doesn't change",
+        "Increase the value of Kc"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adding a reactant (CO) increases Q below K, causing the reaction to shift right to re-establish equilibrium. K is unchanged.",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "For PbCl₂ ⇌ Pb²⁺ + 2Cl⁻, if the molar solubility is s, what is the Ksp expression?",
+      "choices": ["Ksp = s²", "Ksp = 2s²", "Ksp = 4s³", "Ksp = s³"],
+      "correctIndex": 2,
+      "explanation": "[Pb²⁺] = s, [Cl⁻] = 2s. Ksp = [Pb²⁺][Cl⁻]² = (s)(2s)² = 4s³.",
+      "difficulty": "medium"
+    },
+    {
+      "questionText": "The Haber process: N₂ + 3H₂ ⇌ 2NH₃, ΔH = −92 kJ. To maximize NH₃ yield at equilibrium, you should:",
+      "choices": [
+        "Increase temperature and decrease pressure",
+        "Decrease temperature and increase pressure",
+        "Increase temperature and increase pressure",
+        "Decrease both temperature and pressure"
+      ],
+      "correctIndex": 1,
+      "explanation": "The reaction is exothermic, so lower T shifts equilibrium right (more NH₃). The product side has 2 mol gas vs 4 mol gas reactants, so higher pressure also shifts right. Decrease T, increase P.",
+      "difficulty": "medium"
+    },
+    {
+      "questionText": "If Q < Kc for a reaction, which of the following is true?",
+      "choices": [
+        "The reaction is at equilibrium",
+        "The reaction will proceed in the reverse direction",
+        "The reaction will proceed in the forward direction",
+        "The value of K will increase"
+      ],
+      "correctIndex": 2,
+      "explanation": "When Q < K, there are too few products relative to equilibrium. The reaction shifts forward (toward products) until Q = K.",
+      "difficulty": "easy"
+    }
+  ]
+}

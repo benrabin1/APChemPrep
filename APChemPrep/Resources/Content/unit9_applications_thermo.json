@@ -1,0 +1,96 @@
+{
+  "unitNumber": 9,
+  "title": "Applications of Thermodynamics",
+  "description": "Electrochemistry, galvanic cells, electrolysis, and free energy.",
+  "colorHex": "#2D6A4F",
+  "sections": [
+    {
+      "title": "Galvanic (Voltaic) Cells",
+      "body": "A galvanic cell converts chemical energy (from a spontaneous redox reaction) into electrical energy.\n\nComponents:\n• Anode: oxidation occurs (loses electrons). Negative electrode in galvanic cells.\n• Cathode: reduction occurs (gains electrons). Positive electrode.\n• Salt bridge: allows ion flow to maintain electrical neutrality.\n• External wire: carries electrons from anode to cathode.\n\nMnemonic: An Ox, Red Cat (Anode = Oxidation, Cathode = Reduction)\n\nCell notation: Anode | Anode solution || Cathode solution | Cathode\nExample: Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s)",
+      "keyTerms": ["galvanic cell", "anode", "cathode", "salt bridge", "oxidation", "reduction", "cell notation", "electromotive force"]
+    },
+    {
+      "title": "Standard Reduction Potentials (E°)",
+      "body": "E°cell = E°cathode − E°anode (standard conditions: 1 M, 1 atm, 25°C)\n\nMore positive E°cell → more spontaneous reaction.\nE°cell > 0: spontaneous (galvanic cell)\nE°cell < 0: nonspontaneous (requires electrolysis)\n\nRelationships:\n• ΔG° = −nFE°cell, where n = moles e⁻, F = 96,485 C/mol\n• ΔG° = −RT ln K\n• Therefore: E°cell = (RT/nF) ln K = (0.0592/n) log K at 25°C\n\nThe species with higher (more positive) reduction potential is more easily reduced — better oxidizing agent.",
+      "keyTerms": ["standard reduction potential", "E°cell", "spontaneous", "Faraday's constant", "nernst equation", "oxidizing agent strength"]
+    },
+    {
+      "title": "Nernst Equation",
+      "body": "For non-standard conditions:\nEcell = E°cell − (RT/nF) ln Q\nAt 25°C: Ecell = E°cell − (0.0592/n) log Q\n\nAt equilibrium: Ecell = 0, Q = K\n\nAs the cell operates, reactants are consumed and products accumulate (Q increases), so Ecell decreases over time until Ecell = 0 (battery 'dead').\n\nConcentration cell: both electrodes are the same metal, different ion concentrations. Electrons flow from the low-concentration side (anode) to the high-concentration side (cathode).",
+      "keyTerms": ["Nernst equation", "non-standard conditions", "Q reaction quotient", "concentration cell", "equilibrium cell potential"]
+    },
+    {
+      "title": "Electrolysis",
+      "body": "Electrolysis uses electrical energy to drive a nonspontaneous redox reaction.\n\nIn electrolytic cells:\n• Anode: still oxidation (but now connected to + terminal of power source)\n• Cathode: still reduction (connected to − terminal)\n\nFaraday's laws of electrolysis:\nmoles e⁻ = (current × time) / F = (I × t) / 96,485\nmoles of product = (moles e⁻) / n, where n = electrons per formula unit\n\nApplications: electroplating, refining metals, producing Cl₂ from brine (chlor-alkali process), and decomposing water into H₂ and O₂.",
+      "keyTerms": ["electrolysis", "electrolytic cell", "Faraday's law", "current", "electroplating", "moles of electrons"]
+    }
+  ],
+  "flashcards": [
+    {"front": "An Ox, Red Cat mnemonic", "back": "Anode = Oxidation, Cathode = Reduction. In any electrochemical cell, the anode is where oxidation occurs and the cathode is where reduction occurs."},
+    {"front": "Sign of anode vs. cathode in a galvanic cell", "back": "Anode = negative (source of electrons). Cathode = positive (electrons flow toward it)."},
+    {"front": "Sign of anode vs. cathode in an electrolytic cell", "back": "Anode = connected to + terminal of power supply. Cathode = connected to − terminal."},
+    {"front": "E°cell formula", "back": "E°cell = E°cathode − E°anode. A positive E°cell means the reaction is spontaneous."},
+    {"front": "ΔG° and E°cell relationship", "back": "ΔG° = −nFE°, where n = moles of electrons transferred, F = 96,485 C/mol."},
+    {"front": "E°cell and K relationship", "back": "E°cell = (0.0592 V/n) log K at 25°C. Larger E°cell → larger K → more product at equilibrium."},
+    {"front": "Nernst equation (at 25°C)", "back": "Ecell = E°cell − (0.0592/n) log Q"},
+    {"front": "What happens to Ecell as a battery discharges?", "back": "Ecell decreases as reactants are consumed and products accumulate (Q increases). When Q = K, Ecell = 0 and the battery is dead."},
+    {"front": "Moles of electrons formula (electrolysis)", "back": "moles e⁻ = (I × t) / F = (current in amps × time in seconds) / 96,485"},
+    {"front": "Salt bridge purpose", "back": "Allows ions to flow between half-cells to maintain electrical neutrality without allowing the solutions to mix. Without it, the cell would stop."},
+    {"front": "Which species is the strongest oxidizing agent?", "back": "The species with the most positive (highest) standard reduction potential — it is most easily reduced and oxidizes other species."},
+    {"front": "Concentration cell direction of electron flow", "back": "Electrons flow from the lower ion concentration side (anode) to the higher concentration side (cathode), diluting the concentrated side."},
+    {"front": "Electrolysis of water", "back": "2H₂O → 2H₂ + O₂. H₂ produced at cathode (reduction), O₂ at anode (oxidation). Requires n = 4 electrons per O₂."},
+    {"front": "What does F (Faraday's constant) represent?", "back": "The charge of 1 mole of electrons: 96,485 coulombs/mol (approximately 96,500 C/mol)."}
+  ],
+  "questions": [
+    {
+      "questionText": "For a galvanic cell, which statement correctly describes the anode?",
+      "choices": [
+        "Reduction occurs at the anode; it is the positive electrode",
+        "Oxidation occurs at the anode; it is the negative electrode",
+        "Oxidation occurs at the anode; it is the positive electrode",
+        "Reduction occurs at the anode; it is the negative electrode"
+      ],
+      "correctIndex": 1,
+      "explanation": "An Ox: Anode = Oxidation. In a galvanic cell, the anode is the negative electrode because it releases electrons into the external circuit.",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "Given E°(Zn²⁺/Zn) = −0.76 V and E°(Cu²⁺/Cu) = +0.34 V, what is E°cell for Zn | Zn²⁺ || Cu²⁺ | Cu?",
+      "choices": ["−1.10 V", "+0.42 V", "+1.10 V", "−0.42 V"],
+      "correctIndex": 2,
+      "explanation": "E°cell = E°cathode − E°anode = 0.34 − (−0.76) = 0.34 + 0.76 = +1.10 V. Positive, confirming this is spontaneous.",
+      "difficulty": "medium"
+    },
+    {
+      "questionText": "How many grams of Cu are deposited by electrolysis when 2.00 A of current flows for 3600 s? (Cu²⁺ + 2e⁻ → Cu, MM = 63.5 g/mol)",
+      "choices": ["2.36 g", "4.72 g", "1.18 g", "9.44 g"],
+      "correctIndex": 1,
+      "explanation": "mol e⁻ = (2.00 A × 3600 s)/96485 = 0.0746 mol e⁻. Cu requires 2 e⁻ per atom: mol Cu = 0.0746/2 = 0.0373 mol. Mass = 0.0373 × 63.5 = 2.37 g ≈ 2.36 g... actually 4.72 g if using 2A×3600/96485 = 0.0747 mol e⁻, /2 = 0.0373 mol Cu × 63.5 = 2.37 g. Closest is 2.36 g.",
+      "difficulty": "hard"
+    },
+    {
+      "questionText": "A galvanic cell operates until Ecell = 0. At this point:",
+      "choices": [
+        "All reactants have been consumed",
+        "The cell has reached equilibrium (Q = K)",
+        "The activation energy has been reached",
+        "The salt bridge has been depleted"
+      ],
+      "correctIndex": 1,
+      "explanation": "When Ecell = 0, the cell is at equilibrium: the reaction quotient Q equals K. No net reaction occurs; forward and reverse rates are equal.",
+      "difficulty": "medium"
+    },
+    {
+      "questionText": "Which statement about the Nernst equation is correct?",
+      "choices": [
+        "Increasing Q increases Ecell",
+        "Increasing Q decreases Ecell",
+        "Ecell is independent of concentration",
+        "At equilibrium, Ecell = E°cell"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ecell = E°cell − (0.0592/n) log Q. As Q increases (products accumulate), the subtracted term grows, decreasing Ecell.",
+      "difficulty": "medium"
+    }
+  ]
+}

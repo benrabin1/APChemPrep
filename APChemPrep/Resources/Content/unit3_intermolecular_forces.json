@@ -1,0 +1,87 @@
+{
+  "unitNumber": 3,
+  "title": "Intermolecular Forces and Properties",
+  "description": "IMFs, states of matter, solutions, and colligative properties.",
+  "colorHex": "#F18F01",
+  "sections": [
+    {
+      "title": "Types of Intermolecular Forces",
+      "body": "Intermolecular forces (IMFs) act between molecules and determine physical properties like boiling point and viscosity.\n\n1. London Dispersion Forces (LDF): present in ALL molecules. Stronger with larger molar mass (more electrons = more polarizable). Only IMF in nonpolar molecules.\n\n2. Dipole-Dipole Forces: between polar molecules. Stronger than LDF for similar-sized molecules.\n\n3. Hydrogen Bonding: special strong dipole-dipole between H bonded to N, O, or F and a lone pair on N, O, or F of another molecule. Explains why water has a high boiling point.\n\nStrength order: LDF < dipole-dipole < H-bonding < ion-dipole < ionic/covalent bonds",
+      "keyTerms": ["London dispersion forces", "dipole-dipole", "hydrogen bonding", "intermolecular forces", "polarizability", "ion-dipole"]
+    },
+    {
+      "title": "Properties of Liquids and Solids",
+      "body": "Surface tension: the energy needed to increase the surface area of a liquid. Higher IMFs → higher surface tension.\n\nViscosity: resistance to flow. Higher IMFs and larger molecules → higher viscosity.\n\nVapor pressure: the pressure of a gas in equilibrium with its liquid. Higher IMFs → lower vapor pressure → higher boiling point.\n\nTypes of solids:\n• Ionic: high MP, brittle, conducts when molten\n• Metallic: conducts, malleable, ductile\n• Covalent network: very high MP, hard (diamond, SiO₂)\n• Molecular: low MP, soft, poor conductor",
+      "keyTerms": ["surface tension", "viscosity", "vapor pressure", "boiling point", "ionic solid", "metallic solid", "covalent network solid", "molecular solid"]
+    },
+    {
+      "title": "Solutions and Concentration",
+      "body": "'Like dissolves like': polar solvents dissolve polar/ionic solutes; nonpolar solvents dissolve nonpolar solutes.\n\nConcentration units:\n• Molarity (M) = moles solute / liters solution\n• Molality (m) = moles solute / kg solvent\n• Mole fraction (χ) = moles component / total moles\n• Mass percent = (mass solute / mass solution) × 100\n\nDilution: M₁V₁ = M₂V₂",
+      "keyTerms": ["molarity", "molality", "mole fraction", "dilution", "solubility", "miscible", "like dissolves like"]
+    },
+    {
+      "title": "Colligative Properties",
+      "body": "Properties that depend on the NUMBER of solute particles, not their identity:\n\n1. Boiling point elevation: ΔTb = Kb × m × i\n2. Freezing point depression: ΔTf = Kf × m × i\n3. Osmotic pressure: π = MRT\n4. Vapor pressure lowering: Raoult's Law — Psolution = χsolvent × P°solvent\n\nThe van't Hoff factor (i) accounts for dissociation: i = number of particles the solute dissociates into (NaCl → i = 2; glucose → i = 1).",
+      "keyTerms": ["colligative properties", "boiling point elevation", "freezing point depression", "osmotic pressure", "Raoult's law", "van't Hoff factor", "molality"]
+    }
+  ],
+  "flashcards": [
+    {"front": "Which IMF is present in ALL molecules?", "back": "London Dispersion Forces (LDFs), also called van der Waals forces or induced dipole–induced dipole forces."},
+    {"front": "Conditions for hydrogen bonding", "back": "H must be bonded directly to N, O, or F, and the H must interact with a lone pair on another N, O, or F atom."},
+    {"front": "Why does water have an unusually high boiling point?", "back": "Extensive hydrogen bonding between water molecules requires more energy to overcome than other IMFs of similar-sized molecules."},
+    {"front": "Trend: boiling point vs. IMF strength", "back": "Stronger IMFs → higher boiling point (more energy needed to vaporize). Example: HF > HCl because HF hydrogen bonds."},
+    {"front": "Vapor pressure and IMF relationship", "back": "Stronger IMFs → lower vapor pressure → higher boiling point. Volatile liquids have weak IMFs and high vapor pressures."},
+    {"front": "Molarity formula", "back": "M = moles of solute / liters of solution"},
+    {"front": "Dilution equation", "back": "M₁V₁ = M₂V₂ (moles of solute before = moles after dilution)"},
+    {"front": "Freezing point depression formula", "back": "ΔTf = Kf × m × i, where m = molality and i = van't Hoff factor"},
+    {"front": "Van't Hoff factor for NaCl", "back": "i = 2, because NaCl dissociates into Na⁺ and Cl⁻ (2 particles per formula unit)."},
+    {"front": "Raoult's Law", "back": "P_solution = χ_solvent × P°_solvent. Adding a nonvolatile solute lowers the vapor pressure of the solvent."},
+    {"front": "Which type of solid has the highest melting point?", "back": "Covalent network solids (e.g., diamond, SiC) due to extensive covalent bonding throughout the structure."},
+    {"front": "Why does oil not dissolve in water?", "back": "Oil is nonpolar; water is polar. 'Like dissolves like' — polar solvents dissolve polar/ionic substances, not nonpolar ones."},
+    {"front": "Osmotic pressure formula", "back": "π = MRT, where M = molarity, R = 0.0821 L·atm/mol·K, T = temperature in Kelvin."},
+    {"front": "Boiling point elevation formula", "back": "ΔTb = Kb × m × i, where m = molality and i = van't Hoff factor."},
+    {"front": "What does a higher Kb or Kf value mean?", "back": "The solvent shows a greater change in boiling/freezing point per mole of solute. Different solvents have different Kb and Kf constants."}
+  ],
+  "questions": [
+    {
+      "questionText": "Which of the following liquids would have the highest boiling point?",
+      "choices": ["CH₄", "NH₃", "PH₃", "AsH₃"],
+      "correctIndex": 1,
+      "explanation": "NH₃ can form hydrogen bonds (N–H···N), which are the strongest IMF among these molecules. The others only have dipole-dipole or LDF forces.",
+      "difficulty": "medium"
+    },
+    {
+      "questionText": "What is the molarity of a solution made by dissolving 4.0 g of NaOH in enough water to make 500 mL of solution?",
+      "choices": ["0.1 M", "0.2 M", "0.4 M", "8.0 M"],
+      "correctIndex": 1,
+      "explanation": "Molar mass of NaOH = 40 g/mol. Moles = 4.0/40 = 0.10 mol. M = 0.10 mol / 0.500 L = 0.20 M.",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "Adding 0.5 mol of glucose (a non-electrolyte) to 1.0 kg of water will change the freezing point by approximately how much? (Kf = 1.86 °C/m)",
+      "choices": ["−0.93°C", "+0.93°C", "−1.86°C", "+1.86°C"],
+      "correctIndex": 0,
+      "explanation": "ΔTf = Kf × m × i = 1.86 × 0.5 × 1 = 0.93°C. Freezing point decreases, so ΔTf = −0.93°C.",
+      "difficulty": "medium"
+    },
+    {
+      "questionText": "Which type of solid is malleable and a good conductor of electricity in the solid state?",
+      "choices": ["Ionic", "Molecular", "Metallic", "Covalent network"],
+      "correctIndex": 2,
+      "explanation": "Metallic solids have delocalized electrons (electron sea) that allow for electrical conductivity and malleability (layers slide without breaking bonds).",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "A 0.1 m CaCl₂ solution is compared to a 0.1 m glucose solution. Which has the lower freezing point?",
+      "choices": [
+        "CaCl₂, because it dissociates into 3 ions (i=3)",
+        "Glucose, because it does not dissociate",
+        "They are equal because molality is the same",
+        "CaCl₂, because calcium has a greater molar mass"
+      ],
+      "correctIndex": 0,
+      "explanation": "CaCl₂ → Ca²⁺ + 2 Cl⁻, so i = 3. ΔTf is proportional to m × i, so CaCl₂ has 3× more freezing point depression than glucose (i=1).",
+      "difficulty": "medium"
+    }
+  ]
+}

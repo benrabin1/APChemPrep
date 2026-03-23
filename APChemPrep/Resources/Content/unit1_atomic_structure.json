@@ -1,0 +1,137 @@
+{
+  "unitNumber": 1,
+  "title": "Atomic Structure and Properties",
+  "description": "Atomic theory, electron configuration, periodic trends, and moles.",
+  "colorHex": "#2E86AB",
+  "sections": [
+    {
+      "title": "Atomic Theory and Subatomic Particles",
+      "body": "All matter is made of atoms. Each atom has a nucleus containing protons (positive charge, mass ≈ 1 amu) and neutrons (no charge, mass ≈ 1 amu), surrounded by electrons (negative charge, mass ≈ 0) in orbitals.\n\nAtomic number (Z) = number of protons — defines the element.\nMass number (A) = protons + neutrons.\nNeutrons = A − Z.\n\nIsotopes are atoms of the same element with different numbers of neutrons (e.g., C-12 and C-14). They have the same chemical properties but different masses.",
+      "keyTerms": ["atomic number", "mass number", "isotope", "proton", "neutron", "electron", "nucleon"]
+    },
+    {
+      "title": "Electron Configuration",
+      "body": "Electrons occupy orbitals in order of increasing energy (Aufbau principle). The subshells fill in the order: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d, 5p...\n\nHund's Rule: electrons fill degenerate orbitals singly before pairing (minimizes repulsion).\nPauli Exclusion Principle: no two electrons in an atom can have the same four quantum numbers; each orbital holds at most 2 electrons with opposite spins.\n\nNoble gas shorthand: [Ne] 3s² 3p³ for phosphorus.\nValence electrons are those in the outermost shell and determine reactivity.",
+      "keyTerms": ["Aufbau principle", "Hund's rule", "Pauli exclusion principle", "orbital", "valence electrons", "core electrons", "noble gas notation"]
+    },
+    {
+      "title": "Photoelectron Spectroscopy (PES)",
+      "body": "PES measures the energy needed to remove each electron from an atom (ionization energy). The spectrum shows peaks corresponding to different subshells.\n\nHigher binding energy = closer to nucleus = harder to remove.\nPeak height (relative) corresponds to the number of electrons in that subshell.\nPES data can be used to determine electron configuration and identify unknown elements.",
+      "keyTerms": ["photoelectron spectroscopy", "binding energy", "ionization energy", "PES spectrum"]
+    },
+    {
+      "title": "Periodic Trends",
+      "body": "Atomic radius: increases down a group (more shells), decreases across a period (more protons pull electrons closer).\nIonization energy: increases across a period, decreases down a group.\nElectronegativity: increases across a period (Pauling scale), decreases down a group. Fluorine is most electronegative.\nElectron affinity: energy released when an atom gains an electron. Generally increases across a period.\nEffective nuclear charge (Zeff): the net positive charge experienced by valence electrons after shielding by core electrons.",
+      "keyTerms": ["atomic radius", "ionization energy", "electronegativity", "electron affinity", "effective nuclear charge", "shielding", "Zeff"]
+    },
+    {
+      "title": "Moles and Molar Mass",
+      "body": "One mole = 6.022 × 10²³ particles (Avogadro's number).\nMolar mass = mass in grams of one mole of a substance (numerically equal to atomic/molecular mass in amu).\n\nKey conversions:\n• moles = mass (g) / molar mass (g/mol)\n• particles = moles × 6.022 × 10²³\n• For gases at STP: 1 mol = 22.4 L\n\nMass percent: (mass of element / molar mass of compound) × 100%",
+      "keyTerms": ["mole", "Avogadro's number", "molar mass", "STP", "mass percent"]
+    }
+  ],
+  "flashcards": [
+    {"front": "Atomic number (Z)", "back": "The number of protons in the nucleus of an atom. Defines the element."},
+    {"front": "Mass number (A)", "back": "Total number of protons + neutrons in the nucleus. A = Z + neutrons."},
+    {"front": "What are isotopes?", "back": "Atoms of the same element with the same number of protons but different numbers of neutrons."},
+    {"front": "Aufbau Principle", "back": "Electrons fill orbitals starting from the lowest energy level before moving to higher levels."},
+    {"front": "Hund's Rule", "back": "Electrons occupy degenerate (equal-energy) orbitals singly with parallel spins before any orbital is doubly occupied."},
+    {"front": "Pauli Exclusion Principle", "back": "No two electrons in the same atom can have identical sets of quantum numbers. Each orbital holds at most 2 electrons with opposite spins."},
+    {"front": "Electron configuration of sulfur (S, Z=16)", "back": "1s² 2s² 2p⁶ 3s² 3p⁴  or  [Ne] 3s² 3p⁴"},
+    {"front": "Which element is most electronegative?", "back": "Fluorine (F), at 4.0 on the Pauling scale."},
+    {"front": "Trend in atomic radius across a period", "back": "Atomic radius decreases left to right across a period because more protons increase effective nuclear charge, pulling electrons closer."},
+    {"front": "Trend in ionization energy down a group", "back": "Ionization energy decreases down a group because valence electrons are farther from the nucleus and more shielded."},
+    {"front": "Effective nuclear charge (Zeff)", "back": "The net positive charge felt by valence electrons. Zeff = Z − shielding electrons. Increases across a period."},
+    {"front": "Avogadro's number", "back": "6.022 × 10²³ particles per mole."},
+    {"front": "Formula: moles from mass", "back": "moles = mass (g) / molar mass (g/mol)"},
+    {"front": "Molar volume of an ideal gas at STP", "back": "22.4 L/mol at 0°C and 1 atm."},
+    {"front": "What does a PES peak height represent?", "back": "The relative number of electrons in that subshell."},
+    {"front": "What does a higher binding energy mean in PES?", "back": "The electrons are closer to the nucleus and harder to remove (lower-energy subshells show higher binding energies)."},
+    {"front": "Valence electrons", "back": "Electrons in the outermost energy level. They determine an element's reactivity and bonding behavior."},
+    {"front": "Electron configuration of Fe²⁺", "back": "[Ar] 3d⁶ — iron loses its 4s electrons first when forming a cation."},
+    {"front": "Mass percent formula", "back": "Mass % = (mass of element in formula / molar mass of compound) × 100%"},
+    {"front": "How many neutrons does Cl-37 have?", "back": "37 − 17 = 20 neutrons."}
+  ],
+  "questions": [
+    {
+      "questionText": "An atom has 17 protons and 20 neutrons. What is its mass number?",
+      "choices": ["17", "20", "37", "3"],
+      "correctIndex": 2,
+      "explanation": "Mass number = protons + neutrons = 17 + 20 = 37.",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "Which of the following sets of quantum numbers is impossible?",
+      "choices": ["n=2, l=1, ml=0, ms=+½", "n=3, l=2, ml=-2, ms=-½", "n=2, l=2, ml=1, ms=+½", "n=4, l=0, ml=0, ms=-½"],
+      "correctIndex": 2,
+      "explanation": "For n=2, l can be 0 or 1 (l must be less than n). l=2 is not allowed when n=2.",
+      "difficulty": "medium"
+    },
+    {
+      "questionText": "Which element has the electron configuration [Ar] 3d⁵ 4s¹?",
+      "choices": ["Manganese (Mn)", "Chromium (Cr)", "Iron (Fe)", "Vanadium (V)"],
+      "correctIndex": 1,
+      "explanation": "Chromium (Z=24) is an exception: [Ar] 3d⁵ 4s¹ because a half-filled d subshell is especially stable.",
+      "difficulty": "medium"
+    },
+    {
+      "questionText": "Which periodic trend is correctly described?",
+      "choices": [
+        "Ionization energy increases down a group",
+        "Atomic radius decreases down a group",
+        "Electronegativity decreases across a period from left to right",
+        "Ionization energy generally increases across a period"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ionization energy generally increases left to right across a period because effective nuclear charge increases, making electrons harder to remove.",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "How many grams are in 2.5 moles of water (H₂O)?",
+      "choices": ["18 g", "25 g", "45 g", "36 g"],
+      "correctIndex": 2,
+      "explanation": "Molar mass of H₂O = 2(1) + 16 = 18 g/mol. Mass = 2.5 mol × 18 g/mol = 45 g.",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "A PES spectrum shows peaks at binding energies of 2.5 MJ/mol and 48.5 MJ/mol. Which element is this most likely?",
+      "choices": ["Lithium", "Beryllium", "Carbon", "Sodium"],
+      "correctIndex": 0,
+      "explanation": "Lithium has 3 electrons: 2 in 1s (high binding energy ~48.5 MJ/mol) and 1 in 2s (~2.5 MJ/mol). The peak for 1s is taller (2 electrons) than 2s (1 electron).",
+      "difficulty": "hard"
+    },
+    {
+      "questionText": "Which of the following elements has the smallest atomic radius?",
+      "choices": ["Na", "Mg", "Al", "Cl"],
+      "correctIndex": 3,
+      "explanation": "Atomic radius decreases across a period. Cl is the rightmost of these elements in period 3, so it has the highest Zeff and smallest radius.",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "How many atoms are in 0.25 moles of Fe?",
+      "choices": ["6.022 × 10²³", "1.51 × 10²³", "2.41 × 10²³", "3.01 × 10²²"],
+      "correctIndex": 1,
+      "explanation": "0.25 mol × 6.022 × 10²³ atoms/mol = 1.505 × 10²³ ≈ 1.51 × 10²³ atoms.",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "What information does the mass number provide but the atomic number does not?",
+      "choices": ["Number of protons", "Number of electrons in a neutral atom", "Number of neutrons", "The element's identity"],
+      "correctIndex": 2,
+      "explanation": "The atomic number gives the number of protons (and electrons in a neutral atom). The mass number (protons + neutrons) allows you to calculate the number of neutrons.",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "Why does chromium have the electron configuration [Ar] 3d⁵ 4s¹ instead of [Ar] 3d⁴ 4s²?",
+      "choices": [
+        "The 3d orbitals are lower in energy than 4s for chromium",
+        "A half-filled 3d subshell provides extra stability",
+        "The 4s orbital cannot hold 2 electrons in period 4",
+        "Chromium follows the Aufbau principle strictly"
+      ],
+      "correctIndex": 1,
+      "explanation": "Half-filled subshells (3d⁵) have extra stability due to exchange energy. Chromium 'promotes' one 4s electron to achieve this configuration.",
+      "difficulty": "hard"
+    }
+  ]
+}

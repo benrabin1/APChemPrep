@@ -1,0 +1,90 @@
+{
+  "unitNumber": 5,
+  "title": "Kinetics",
+  "description": "Reaction rates, rate laws, mechanisms, and activation energy.",
+  "colorHex": "#44BBA4",
+  "sections": [
+    {
+      "title": "Reaction Rate and Rate Laws",
+      "body": "Reaction rate measures how quickly reactants are consumed or products are formed:\nRate = −Δ[reactant]/Δt = +Δ[product]/Δt\n\nRate law: Rate = k[A]^m[B]^n\n• k = rate constant (depends only on temperature)\n• m, n = reaction orders (determined experimentally, NOT from stoichiometry)\n• Overall order = m + n\n\nUnits of k depend on overall order:\n• 0th order: M/s or mol/(L·s)\n• 1st order: 1/s or s⁻¹\n• 2nd order: 1/(M·s) or L/(mol·s)",
+      "keyTerms": ["reaction rate", "rate law", "rate constant k", "reaction order", "overall order", "initial rate method"]
+    },
+    {
+      "title": "Integrated Rate Laws",
+      "body": "Used to find concentration at a given time or the time for a concentration to reach a value.\n\n• Zero order: [A]t = [A]₀ − kt; half-life: t½ = [A]₀/2k\n• First order: ln[A]t = ln[A]₀ − kt; t½ = 0.693/k (constant, independent of concentration)\n• Second order: 1/[A]t = 1/[A]₀ + kt; t½ = 1/(k[A]₀)\n\nGraphical method:\n• Zero order: [A] vs t is linear\n• First order: ln[A] vs t is linear\n• Second order: 1/[A] vs t is linear",
+      "keyTerms": ["integrated rate law", "zero order", "first order", "second order", "half-life", "half-life formula", "graphical analysis"]
+    },
+    {
+      "title": "Collision Theory and Activation Energy",
+      "body": "For a reaction to occur, molecules must:\n1. Collide with sufficient energy (≥ activation energy, Ea)\n2. Collide with proper orientation\n\nActivation energy (Ea): the minimum energy required for a successful collision. Found from the Arrhenius equation:\nk = Ae^(−Ea/RT)\n\nln(k₂/k₁) = (Ea/R)(1/T₁ − 1/T₂)\n\nHigher T → more molecules have energy ≥ Ea → faster rate.\nCatalyst: provides an alternate pathway with lower Ea, increasing rate without being consumed.",
+      "keyTerms": ["activation energy", "Arrhenius equation", "collision theory", "catalyst", "transition state", "activated complex", "Ea"]
+    },
+    {
+      "title": "Reaction Mechanisms",
+      "body": "A mechanism is a sequence of elementary steps that adds up to the overall reaction.\n\nElementary step: a single molecular event. Its rate law is written directly from its molecularity.\nRate-determining step (RDS): the slowest step — it controls the overall reaction rate.\n\nIntermediate: produced in one step and consumed in a later step (does not appear in overall equation).\nCatalyst: appears as a reactant in an early step and regenerated in a later step.\n\nThe proposed mechanism must:\n1. Add up to the overall equation\n2. Have a rate law consistent with the experimentally observed rate law",
+      "keyTerms": ["mechanism", "elementary step", "rate-determining step", "intermediate", "molecularity", "unimolecular", "bimolecular"]
+    }
+  ],
+  "flashcards": [
+    {"front": "How do you determine reaction orders from initial rate data?", "back": "Compare experiments where one reactant concentration doubles (or changes by a known factor) while others are held constant. The ratio of rates gives the order: if rate doubles when [A] doubles, order is 1; if rate quadruples, order is 2."},
+    {"front": "Rate constant units for a second-order reaction", "back": "L/(mol·s) or M⁻¹·s⁻¹"},
+    {"front": "Half-life for a first-order reaction", "back": "t½ = 0.693/k. It is constant — independent of the initial concentration."},
+    {"front": "How to identify reaction order from a graph", "back": "• [A] vs. t linear → 0th order\n• ln[A] vs. t linear → 1st order\n• 1/[A] vs. t linear → 2nd order"},
+    {"front": "Arrhenius equation", "back": "k = Ae^(−Ea/RT)\nwhere A = frequency factor, Ea = activation energy, R = 8.314 J/mol·K, T = temperature (K)"},
+    {"front": "Effect of catalyst on reaction energy diagram", "back": "A catalyst lowers the activation energy (Ea) for both the forward and reverse reactions. It does NOT change ΔH of the overall reaction."},
+    {"front": "What is the rate-determining step?", "back": "The slowest elementary step in a reaction mechanism. It determines the overall rate and shape of the rate law."},
+    {"front": "Intermediate vs. catalyst in a mechanism", "back": "Intermediate: produced in one step, consumed in a later step (not in overall equation).\nCatalyst: consumed in an early step, regenerated later (appears in overall reaction as a reactant and product that cancel)."},
+    {"front": "Transition state (activated complex)", "back": "The unstable, high-energy configuration at the peak of the energy diagram, where old bonds are breaking and new bonds are forming."},
+    {"front": "Two requirements for a successful collision", "back": "1. Sufficient energy (≥ Ea)\n2. Correct orientation of molecules"},
+    {"front": "What does a large k value indicate?", "back": "A fast reaction rate. k increases with temperature and is independent of concentration."},
+    {"front": "Integrated rate law for first-order reaction", "back": "ln[A]t = ln[A]₀ − kt, or equivalently [A]t = [A]₀e^(−kt)"},
+    {"front": "How does increasing temperature affect rate?", "back": "It increases rate by giving more molecules enough energy to exceed the activation energy threshold (shifts Maxwell-Boltzmann curve)."}
+  ],
+  "questions": [
+    {
+      "questionText": "For the reaction A + B → C, doubling [A] quadruples the rate, and doubling [B] doubles the rate. What is the rate law?",
+      "choices": ["Rate = k[A][B]", "Rate = k[A]²[B]", "Rate = k[A][B]²", "Rate = k[A]²[B]²"],
+      "correctIndex": 1,
+      "explanation": "Doubling [A] quadruples the rate → order in A is 2. Doubling [B] doubles rate → order in B is 1. Rate = k[A]²[B].",
+      "difficulty": "medium"
+    },
+    {
+      "questionText": "The half-life of a first-order reaction is 20 s. What fraction of the reactant remains after 60 s?",
+      "choices": ["1/2", "1/4", "1/8", "1/16"],
+      "correctIndex": 2,
+      "explanation": "60 s = 3 half-lives. After each half-life the amount halves: (½)³ = 1/8 remains.",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "Which graph would be linear for a zero-order reaction?",
+      "choices": ["ln[A] vs. time", "1/[A] vs. time", "[A] vs. time", "[A]² vs. time"],
+      "correctIndex": 2,
+      "explanation": "For a zero-order reaction, [A]t = [A]₀ − kt, which is linear in [A] vs. t.",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "A catalyst increases the reaction rate by:",
+      "choices": [
+        "Increasing the temperature of the reaction",
+        "Providing an alternate pathway with lower activation energy",
+        "Shifting the equilibrium toward the products",
+        "Increasing the concentrations of reactants"
+      ],
+      "correctIndex": 1,
+      "explanation": "A catalyst provides an alternate mechanism with a lower activation energy, allowing more collisions to be successful without changing temperature, concentrations, or the thermodynamics (ΔH, ΔG).",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "In a proposed mechanism, an intermediate is best described as:",
+      "choices": [
+        "A substance that slows the reaction",
+        "A species present at the energy maximum (transition state)",
+        "A species formed in one step and consumed in a later step",
+        "A species that lowers the activation energy"
+      ],
+      "correctIndex": 2,
+      "explanation": "An intermediate is produced in an early elementary step and consumed in a later step. It does not appear in the overall balanced equation but can appear in proposed mechanisms.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "unitNumber": 2,
+  "title": "Molecular and Ionic Compound Structure",
+  "description": "Lewis structures, VSEPR, bonding types, and compound properties.",
+  "colorHex": "#A23B72",
+  "sections": [
+    {
+      "title": "Ionic vs. Covalent Bonding",
+      "body": "Ionic bonds form between metals and nonmetals via electron transfer. The electronegativity difference (ΔEN) determines bond character:\n• ΔEN > 1.7: ionic\n• 0.4 < ΔEN < 1.7: polar covalent\n• ΔEN < 0.4: nonpolar covalent\n\nIonic compounds form crystal lattice structures with high melting points and conduct electricity when dissolved in water (electrolytes). Covalent compounds have lower melting points and most do not conduct electricity.",
+      "keyTerms": ["ionic bond", "covalent bond", "polar covalent", "electronegativity difference", "electrolyte", "lattice energy"]
+    },
+    {
+      "title": "Lewis Structures",
+      "body": "Steps to draw a Lewis structure:\n1. Count total valence electrons\n2. Connect atoms with single bonds (use 2 e⁻ per bond)\n3. Complete octets on terminal atoms\n4. Place remaining electrons on the central atom\n5. If central atom lacks an octet, form double or triple bonds\n\nFormal charge = (valence electrons) − (lone pair electrons) − ½(bonding electrons). Minimize formal charges and place negative formal charges on more electronegative atoms.\n\nExceptions to the octet rule:\n• Electron-deficient (BF₃: only 6 electrons on B)\n• Expanded octets (SF₆: 12 electrons on S, d orbitals)\n• Odd-electron molecules (NO: 11 electrons total)",
+      "keyTerms": ["Lewis structure", "valence electrons", "formal charge", "octet rule", "lone pair", "expanded octet", "resonance"]
+    },
+    {
+      "title": "VSEPR Theory",
+      "body": "Valence Shell Electron Pair Repulsion: electron groups (bonds + lone pairs) arrange to minimize repulsion.\n\nCommon geometries based on electron groups around central atom:\n• 2 groups: linear (180°)\n• 3 groups: trigonal planar (120°); bent if 1 lone pair\n• 4 groups: tetrahedral (109.5°); trigonal pyramidal (1 LP); bent (2 LP)\n• 5 groups: trigonal bipyramidal; see-saw (1 LP); T-shaped (2 LP)\n• 6 groups: octahedral; square pyramidal (1 LP); square planar (2 LP)\n\nLone pairs take up more space than bonding pairs, compressing bond angles.",
+      "keyTerms": ["VSEPR", "electron geometry", "molecular geometry", "bond angle", "lone pair", "linear", "tetrahedral", "trigonal planar", "octahedral"]
+    },
+    {
+      "title": "Polarity and Dipole Moments",
+      "body": "A molecule is polar if it has polar bonds AND asymmetric geometry (bond dipoles don't cancel).\n\nCO₂ is nonpolar: polar bonds cancel (linear, symmetric).\nH₂O is polar: bent geometry, bond dipoles add.\nNH₃ is polar: trigonal pyramidal, N lone pair creates asymmetry.\nCH₄ is nonpolar: symmetric tetrahedral.\n\nPolarity affects physical properties: boiling point, solubility ('like dissolves like').",
+      "keyTerms": ["dipole moment", "polar molecule", "nonpolar molecule", "bond dipole", "symmetry"]
+    }
+  ],
+  "flashcards": [
+    {"front": "When is a bond considered ionic?", "back": "When the electronegativity difference (ΔEN) between the two atoms is greater than 1.7."},
+    {"front": "Formal charge formula", "back": "FC = (# valence electrons) − (# lone pair electrons) − ½(# bonding electrons)"},
+    {"front": "What is resonance?", "back": "When a molecule's structure cannot be described by a single Lewis structure; the true structure is a hybrid (average) of two or more resonance structures."},
+    {"front": "Electron geometry vs. molecular geometry", "back": "Electron geometry counts all electron groups (bonds + lone pairs). Molecular geometry only considers atom positions, ignoring lone pairs."},
+    {"front": "Shape and bond angle of BF₃", "back": "Trigonal planar, 120°. B is electron-deficient with only 6 valence electrons."},
+    {"front": "Shape and bond angle of H₂O", "back": "Bent, ~104.5°. Oxygen has 2 lone pairs that compress the H–O–H angle below 109.5°."},
+    {"front": "Shape of NH₃", "back": "Trigonal pyramidal, ~107°. Nitrogen has 1 lone pair."},
+    {"front": "What makes a molecule polar?", "back": "It must have polar bonds AND asymmetric geometry so the bond dipoles do not cancel."},
+    {"front": "Why is CO₂ nonpolar?", "back": "Although C=O bonds are polar, the linear geometry causes the two dipoles to point in opposite directions and cancel."},
+    {"front": "Octet rule exceptions — electron deficient", "back": "Some elements (B, Be, Al) can form stable compounds with fewer than 8 electrons around the central atom (e.g., BF₃ has 6 on B)."},
+    {"front": "Lattice energy", "back": "The energy released when gaseous ions combine to form an ionic solid. Higher lattice energy = stronger ionic compound. Increases with higher charges and smaller ions."},
+    {"front": "Shape of SF₆", "back": "Octahedral, 90°. Sulfur has an expanded octet (12 electrons) using d orbitals."},
+    {"front": "Shape of PCl₅", "back": "Trigonal bipyramidal. Has both axial (90°) and equatorial (120°) positions."},
+    {"front": "Bond order in resonance structures", "back": "Average of the bond orders across all resonance structures. E.g., ozone (O₃) has bond order 1.5."},
+    {"front": "What is a coordinate covalent bond?", "back": "A bond where both electrons come from the same atom (e.g., NH₃ donating to H⁺ to form NH₄⁺)."}
+  ],
+  "questions": [
+    {
+      "questionText": "What is the molecular geometry of SF₄?",
+      "choices": ["Tetrahedral", "See-saw", "Square planar", "Trigonal pyramidal"],
+      "correctIndex": 1,
+      "explanation": "SF₄ has 5 electron groups (4 bonds + 1 lone pair), giving a see-saw molecular geometry.",
+      "difficulty": "medium"
+    },
+    {
+      "questionText": "Which molecule has a dipole moment of zero?",
+      "choices": ["H₂O", "NH₃", "CCl₄", "SO₂"],
+      "correctIndex": 2,
+      "explanation": "CCl₄ is tetrahedral with symmetric geometry, so the four C–Cl dipoles cancel, giving a net dipole of zero.",
+      "difficulty": "medium"
+    },
+    {
+      "questionText": "Which of the following has the greatest lattice energy?",
+      "choices": ["NaCl", "MgO", "KBr", "CaS"],
+      "correctIndex": 1,
+      "explanation": "MgO has 2+ and 2- ions (highest charge product) and small ionic radii, giving it the greatest lattice energy.",
+      "difficulty": "medium"
+    },
+    {
+      "questionText": "What is the formal charge on nitrogen in NH₄⁺?",
+      "choices": ["+1", "0", "-1", "+2"],
+      "correctIndex": 0,
+      "explanation": "N in NH₄⁺ has 5 valence e⁻, 0 lone pairs, and 4 bonds (8 bonding e⁻). FC = 5 − 0 − 4 = +1.",
+      "difficulty": "hard"
+    },
+    {
+      "questionText": "Which of the following best explains why BF₃ is an exception to the octet rule?",
+      "choices": [
+        "F is too electronegative to share electrons fully",
+        "B only has 3 valence electrons and forms 3 bonds, leaving it with 6 electrons",
+        "BF₃ has expanded octets in the d orbitals of B",
+        "B forms a coordinate covalent bond with a lone pair from F"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boron has 3 valence electrons. When it forms 3 covalent bonds, it uses all its electrons and ends up with only 6 around it — an electron-deficient molecule.",
+      "difficulty": "medium"
+    }
+  ]
+}

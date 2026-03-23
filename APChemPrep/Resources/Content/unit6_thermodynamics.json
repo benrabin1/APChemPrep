@@ -1,0 +1,90 @@
+{
+  "unitNumber": 6,
+  "title": "Thermodynamics",
+  "description": "Energy, enthalpy, entropy, Gibbs free energy, and Hess's law.",
+  "colorHex": "#E84855",
+  "sections": [
+    {
+      "title": "Energy, Heat, and Work",
+      "body": "First Law of Thermodynamics: energy is conserved. ΔE = q + w\n• q = heat: positive if system absorbs heat (endothermic), negative if heat released (exothermic)\n• w = work: w = −PΔV for gases (expansion work)\n\nCalorimetry: measuring heat flow\n• q = mcΔT (for heating a substance, c = specific heat)\n• q = nCΔT (for moles, C = molar heat capacity)\n• Bomb calorimeter measures qrxn = −qcal = −CcalΔT\n\nSpecific heat of water: 4.184 J/(g·°C)",
+      "keyTerms": ["first law of thermodynamics", "enthalpy", "heat", "work", "calorimetry", "specific heat", "exothermic", "endothermic"]
+    },
+    {
+      "title": "Enthalpy (ΔH)",
+      "body": "Enthalpy (H) is a state function: ΔH = Hproducts − Hreactants\n\n• ΔH < 0: exothermic (releases heat to surroundings)\n• ΔH > 0: endothermic (absorbs heat from surroundings)\n\nHess's Law: ΔH for a reaction equals the sum of ΔH values for any series of steps that lead from reactants to products.\n\nΔH°rxn from standard enthalpies of formation:\nΔH°rxn = Σ n·ΔHf°(products) − Σ m·ΔHf°(reactants)\n\nΔHf° for elements in standard state = 0\n\nBond energies: ΔHrxn ≈ Σ (bonds broken) − Σ (bonds formed)",
+      "keyTerms": ["enthalpy", "Hess's law", "enthalpy of formation", "standard enthalpy", "bond energy", "state function", "exothermic", "endothermic"]
+    },
+    {
+      "title": "Entropy (ΔS)",
+      "body": "Entropy (S) measures disorder or the number of microstates in a system.\n\nSecond Law: the entropy of the universe increases in any spontaneous process.\nΔSuniverse = ΔSsystem + ΔSsurroundings ≥ 0\n\nFactors that increase entropy:\n• Increasing temperature\n• Going from solid → liquid → gas\n• Increasing moles of gas in a reaction\n• Mixing substances\n• Dissolution of ionic compounds\n\nΔS°rxn = Σ n·S°(products) − Σ m·S°(reactants)",
+      "keyTerms": ["entropy", "second law of thermodynamics", "microstates", "disorder", "standard entropy", "ΔSuniverse"]
+    },
+    {
+      "title": "Gibbs Free Energy (ΔG)",
+      "body": "ΔG determines spontaneity at constant T and P:\nΔG = ΔH − TΔS\n\n• ΔG < 0: spontaneous (favorable)\n• ΔG > 0: nonspontaneous (requires energy input)\n• ΔG = 0: at equilibrium\n\nSpontaneity summary:\n• ΔH−, ΔS+: always spontaneous\n• ΔH+, ΔS−: never spontaneous\n• ΔH−, ΔS−: spontaneous at low T (ΔH dominates)\n• ΔH+, ΔS+: spontaneous at high T (TΔS dominates)\n\nRelation to equilibrium: ΔG° = −RT ln K\nRelation to cell potential: ΔG° = −nFE°",
+      "keyTerms": ["Gibbs free energy", "spontaneous", "ΔG = ΔH − TΔS", "equilibrium constant", "standard free energy", "temperature dependence"]
+    }
+  ],
+  "flashcards": [
+    {"front": "First Law of Thermodynamics", "back": "Energy cannot be created or destroyed: ΔE = q + w, where q = heat and w = work."},
+    {"front": "Sign convention for q", "back": "+q = system absorbs heat (endothermic); −q = system releases heat (exothermic)."},
+    {"front": "Formula: heat from temperature change", "back": "q = mcΔT, where m = mass (g), c = specific heat (J/g·°C), ΔT = change in temperature."},
+    {"front": "Specific heat of water", "back": "4.184 J/(g·°C)"},
+    {"front": "Hess's Law", "back": "ΔH of a reaction is the same whether it occurs in one step or multiple steps. You can add reactions (and their ΔH values) to find ΔH for a target reaction."},
+    {"front": "Standard enthalpy of formation (ΔHf°)", "back": "The enthalpy change for forming 1 mol of a compound from its elements in their standard states. ΔHf° = 0 for elements in their standard state."},
+    {"front": "ΔH°rxn from bond energies", "back": "ΔHrxn ≈ Σ(bond energies broken) − Σ(bond energies formed). Breaking bonds requires energy (+); forming bonds releases energy (−)."},
+    {"front": "Entropy trend: states of matter", "back": "S(solid) < S(liquid) << S(gas). Phase changes that increase freedom of motion increase entropy."},
+    {"front": "When does a reaction with ΔH > 0 and ΔS > 0 become spontaneous?", "back": "At high temperatures, where TΔS > ΔH, making ΔG = ΔH − TΔS < 0."},
+    {"front": "ΔG° and equilibrium constant relationship", "back": "ΔG° = −RT ln K. If ΔG° < 0, K > 1 (products favored). If ΔG° > 0, K < 1 (reactants favored)."},
+    {"front": "ΔG and cell potential", "back": "ΔG° = −nFE°, where n = moles of electrons, F = Faraday's constant (96,485 C/mol), E° = standard cell potential."},
+    {"front": "Second Law of Thermodynamics", "back": "ΔS_universe = ΔS_system + ΔS_surroundings ≥ 0. The total entropy of the universe always increases in a spontaneous process."},
+    {"front": "How does increasing moles of gas affect ΔS?", "back": "Increasing moles of gas increases entropy (ΔS > 0) because gases have much higher entropy than liquids or solids."}
+  ],
+  "questions": [
+    {
+      "questionText": "When 50.0 g of water is heated from 20.0°C to 40.0°C, how much heat is absorbed? (c = 4.184 J/g·°C)",
+      "choices": ["4184 J", "2092 J", "1045 J", "418.4 J"],
+      "correctIndex": 0,
+      "explanation": "q = mcΔT = 50.0 g × 4.184 J/g·°C × 20.0°C = 4184 J.",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "A reaction has ΔH = +50 kJ and ΔS = +150 J/K. At what temperature does the reaction become spontaneous?",
+      "choices": ["Below 333 K", "Above 333 K", "At any temperature", "Never spontaneous"],
+      "correctIndex": 1,
+      "explanation": "ΔG = ΔH − TΔS. Spontaneous when ΔG < 0: T > ΔH/ΔS = 50,000 J / 150 J/K = 333 K. Spontaneous above 333 K.",
+      "difficulty": "medium"
+    },
+    {
+      "questionText": "Which of the following changes represents an increase in entropy?",
+      "choices": [
+        "CO₂(g) → CO₂(s)",
+        "H₂O(l) → H₂O(s)",
+        "2SO₂(g) + O₂(g) → 2SO₃(g)",
+        "CaCO₃(s) → CaO(s) + CO₂(g)"
+      ],
+      "correctIndex": 3,
+      "explanation": "CaCO₃(s) → CaO(s) + CO₂(g) produces a gas from a solid, greatly increasing entropy (gas has much higher entropy than solid).",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "Given ΔG° = −16.5 kJ/mol at 298 K, what is the approximate equilibrium constant K?",
+      "choices": ["K ≈ 1", "K < 1", "K ≈ 800", "K ≈ 0.0013"],
+      "correctIndex": 2,
+      "explanation": "ΔG° = −RT ln K → ln K = −ΔG°/RT = 16,500/(8.314 × 298) = 6.66 → K = e^6.66 ≈ 780. Closest is ~800.",
+      "difficulty": "hard"
+    },
+    {
+      "questionText": "For a reaction where ΔH < 0 and ΔS < 0, which statement is correct?",
+      "choices": [
+        "The reaction is always spontaneous",
+        "The reaction is never spontaneous",
+        "The reaction is spontaneous at low temperatures",
+        "The reaction is spontaneous at high temperatures"
+      ],
+      "correctIndex": 2,
+      "explanation": "ΔG = ΔH − TΔS. With ΔH < 0 and ΔS < 0: at low T, |ΔH| > |TΔS|, so ΔG < 0 (spontaneous). At high T, the −TΔS term becomes large and positive, making ΔG > 0.",
+      "difficulty": "medium"
+    }
+  ]
+}

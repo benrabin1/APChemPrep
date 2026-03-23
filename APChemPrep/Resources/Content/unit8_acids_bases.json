@@ -1,0 +1,81 @@
+{
+  "unitNumber": 8,
+  "title": "Acids and Bases",
+  "description": "Brønsted-Lowry theory, pH, buffers, and titrations.",
+  "colorHex": "#3D7EAA",
+  "sections": [
+    {
+      "title": "Acid-Base Theories",
+      "body": "Arrhenius: acid produces H⁺ in water; base produces OH⁻.\n\nBrønsted-Lowry (broader): acid = proton donor; base = proton acceptor. Every acid has a conjugate base; every base has a conjugate acid.\n\nLewis (broadest): acid = electron pair acceptor; base = electron pair donor. Includes reactions without proton transfer (e.g., BF₃ + NH₃).\n\nConjugate pairs differ by one H⁺:\n• HCl donates H⁺ → conjugate base is Cl⁻\n• NH₃ accepts H⁺ → conjugate acid is NH₄⁺\n\nStrong acids fully dissociate: HCl, HBr, HI, HNO₃, HClO₄, H₂SO₄.\nStrong bases fully dissociate: group 1A hydroxides (NaOH, KOH) and Ba(OH)₂.",
+      "keyTerms": ["Brønsted-Lowry", "conjugate acid-base pair", "Lewis acid", "Lewis base", "strong acid", "strong base", "Arrhenius"]
+    },
+    {
+      "title": "pH and Ka",
+      "body": "pH = −log[H⁺] or −log[H₃O⁺]\npOH = −log[OH⁻]\npH + pOH = 14 (at 25°C)\n\nKw = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴ at 25°C\n\nWeak acids partially dissociate:\nHA ⇌ H⁺ + A⁻\nKa = [H⁺][A⁻] / [HA]\nFor weak acids: [H⁺] = √(Ka × [HA]initial)\n\npKa = −log Ka; smaller pKa = stronger weak acid\nRelationship: Ka × Kb = Kw for conjugate pairs",
+      "keyTerms": ["pH", "pOH", "Ka", "Kb", "Kw", "pKa", "weak acid", "weak base", "acid dissociation constant"]
+    },
+    {
+      "title": "Buffers",
+      "body": "A buffer resists changes in pH when small amounts of acid or base are added. It consists of a weak acid and its conjugate base (or weak base and conjugate acid) in similar concentrations.\n\nHenderson-Hasselbalch equation:\npH = pKa + log([A⁻]/[HA])\n\nBuffer capacity is greatest when [HA] ≈ [A⁻] (i.e., pH ≈ pKa).\n\nAdding acid to buffer: H⁺ + A⁻ → HA (converts base to acid)\nAdding base to buffer: OH⁻ + HA → A⁻ + H₂O (converts acid to base)\n\nBuffers fail when all the conjugate acid or base is consumed.",
+      "keyTerms": ["buffer", "Henderson-Hasselbalch equation", "buffer capacity", "pKa", "conjugate acid-base pair"]
+    },
+    {
+      "title": "Titrations",
+      "body": "Titration: adding a standard solution (titrant) to a solution of unknown concentration until the equivalence point is reached.\n\nEquivalence point: moles acid = moles base (for monoprotic acids).\n\npH at equivalence point:\n• Strong acid + strong base → pH = 7\n• Weak acid + strong base → pH > 7 (conjugate base remains)\n• Weak base + strong acid → pH < 7 (conjugate acid remains)\n\nHalf-equivalence point: exactly half the acid has been neutralized → [HA] = [A⁻] → pH = pKa\n\nIndicators: weak acids that change color at a specific pH. Choose an indicator whose pKa ≈ pH at equivalence point.",
+      "keyTerms": ["titration", "equivalence point", "half-equivalence point", "indicator", "pH curve", "monoprotic", "polyprotic"]
+    }
+  ],
+  "flashcards": [
+    {"front": "Brønsted-Lowry acid", "back": "A proton (H⁺) donor. In a reaction, it gives an H⁺ to the base."},
+    {"front": "Brønsted-Lowry base", "back": "A proton (H⁺) acceptor. In a reaction, it takes an H⁺ from the acid."},
+    {"front": "Conjugate acid-base pair", "back": "Two species that differ by exactly one H⁺. Example: HCl / Cl⁻ or NH₃ / NH₄⁺."},
+    {"front": "Strong acids (memorize these 6)", "back": "HCl, HBr, HI, HNO₃, HClO₄, H₂SO₄ (and HClO₃). These completely dissociate in water."},
+    {"front": "pH formula", "back": "pH = −log[H⁺]. At 25°C: pH + pOH = 14."},
+    {"front": "Kw", "back": "Kw = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴ at 25°C. Pure water: [H⁺] = [OH⁻] = 1.0 × 10⁻⁷ M, pH = 7."},
+    {"front": "For a weak acid, approximate [H⁺]", "back": "[H⁺] ≈ √(Ka × C), where C = initial concentration of the weak acid."},
+    {"front": "Henderson-Hasselbalch equation", "back": "pH = pKa + log([A⁻]/[HA])"},
+    {"front": "Buffer: what happens when you add acid?", "back": "The conjugate base (A⁻) reacts with H⁺: A⁻ + H⁺ → HA. pH changes only slightly."},
+    {"front": "pH at the half-equivalence point", "back": "pH = pKa, because [HA] = [A⁻] at this point, so log([A⁻]/[HA]) = log(1) = 0."},
+    {"front": "pH at equivalence point: weak acid + strong base", "back": "pH > 7, because the conjugate base (A⁻) hydrolyzes: A⁻ + H₂O ⇌ HA + OH⁻"},
+    {"front": "Lewis acid vs. Lewis base", "back": "Lewis acid: electron pair acceptor (e.g., BF₃). Lewis base: electron pair donor (e.g., NH₃, any molecule with lone pairs)."},
+    {"front": "Ka × Kb = ?", "back": "Ka × Kb = Kw = 1.0 × 10⁻¹⁴ for a conjugate acid-base pair at 25°C."},
+    {"front": "Relationship between acid strength and conjugate base strength", "back": "Stronger acid → weaker conjugate base (and vice versa). HCl is strong → Cl⁻ is very weak base."}
+  ],
+  "questions": [
+    {
+      "questionText": "In the reaction NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, what is the Brønsted-Lowry acid on the left side?",
+      "choices": ["NH₃", "H₂O", "NH₄⁺", "OH⁻"],
+      "correctIndex": 1,
+      "explanation": "H₂O donates a proton (H⁺) to NH₃, making it the Brønsted-Lowry acid. NH₃ is the base (proton acceptor).",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "What is the pH of a 0.010 M HCl solution?",
+      "choices": ["1", "2", "12", "13"],
+      "correctIndex": 1,
+      "explanation": "HCl is a strong acid, fully dissociating: [H⁺] = 0.010 M. pH = −log(0.010) = −log(10⁻²) = 2.",
+      "difficulty": "easy"
+    },
+    {
+      "questionText": "A buffer is made with acetic acid (pKa = 4.74) and sodium acetate. If [CH₃COO⁻]/[CH₃COOH] = 10, what is the pH?",
+      "choices": ["3.74", "4.74", "5.74", "6.74"],
+      "correctIndex": 2,
+      "explanation": "pH = pKa + log([A⁻]/[HA]) = 4.74 + log(10) = 4.74 + 1 = 5.74.",
+      "difficulty": "medium"
+    },
+    {
+      "questionText": "At the equivalence point of a titration of a weak acid with a strong base, the solution is:",
+      "choices": ["Acidic (pH < 7)", "Neutral (pH = 7)", "Basic (pH > 7)", "Impossible to determine without Ka"],
+      "correctIndex": 2,
+      "explanation": "At the equivalence point, all the weak acid has been converted to its conjugate base (A⁻). The conjugate base hydrolyzes: A⁻ + H₂O ⇌ HA + OH⁻, producing OH⁻ and making the solution basic.",
+      "difficulty": "medium"
+    },
+    {
+      "questionText": "Which of the following is a Lewis acid but NOT a Brønsted-Lowry acid?",
+      "choices": ["HCl", "H₂SO₄", "BF₃", "NH₄⁺"],
+      "correctIndex": 2,
+      "explanation": "BF₃ accepts an electron pair (Lewis acid) but has no proton to donate (not Brønsted-Lowry acid). HCl, H₂SO₄, and NH₄⁺ can all donate protons.",
+      "difficulty": "medium"
+    }
+  ]
+}
